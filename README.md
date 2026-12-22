@@ -11,7 +11,7 @@
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-tools-dark.svg"><img src="assets/section-tools-light.svg" width="100%" alt="02 — Tools"></picture></h3>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img src="assets/tools-light.svg" width="100%" alt="C++, C, Python, STM32, ESP32, Raspberry Pi, Jetson, LoRa, OpenCV, Dobot, CMake, Ubuntu, VSCode, Inventor, Discord Bot"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img src="assets/tools-light.svg" width="100%" alt="C++, C, Python, ROS 2, STM32, ESP32, Raspberry Pi, Jetson, LoRa, OpenCV, Dobot, CMake, Ubuntu, Git, GitHub, VSCode, KiCad, Inventor, Discord Bot"></picture>
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-log-dark.svg"><img src="assets/section-log-light.svg" width="100%" alt="03 — Log"></picture></h3>
 
