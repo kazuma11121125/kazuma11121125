@@ -24,13 +24,10 @@
 
 | | |
 |:--|:--|
-| **[FH6-TuneAnalyzer](https://github.com/kazuma11121125/FH6-TuneAnalyzer)** | Forza Horizon 6 の走行データを記録して、ブラウザで再生・比較するツール<br><sub>C++20 / TypeScript</sub> |
+| **[DPI-BOT](https://discord.com/api/oauth2/authorize?client_id=943752169029505114&permissions=2684480528&scope=applications.commands%20bot)** | 自分で開発・運営している Discord Bot。リンクからサーバーに招待できます<br><sub>Discord Bot</sub> |
+| **[ロボコン](https://github.com/nitoc-roboken-team)** | 大分高専 ロボット研究部の制御班で、高専ロボコンに出るロボットのプログラムを担当<br><sub>制御</sub> |
 | **[BadApple](https://github.com/kazuma11121125/BadApple)** | Bad Apple!! をターミナルにブロック文字で再生するプレイヤー<br><sub>C++ / OpenCV / OpenMP</sub> |
-| **[LOLA](https://github.com/kazuma11121125/LOLA)** | ESP32 の LoRa 通信で、C++ の構造体をそのまま送受信するライブラリ<br><sub>C++ / ESP32</sub> |
-| **[HSS.py](https://github.com/HSS-Project/HSS.py)** | HSS API の Python ラッパー。見本の Bot は [HSS-bot](https://github.com/HSS-Project/HSS-bot)<br><sub>Python</sub> |
-| **[dobot-Tic-Tac-Toe](https://github.com/kazuma11121125/dobot-Tic-Tac-Toe)** | 2台の Dobot が交互に描いて三目並べをする<br><sub>Python / Dobot</sub> |
-| **[AuCamPRO](https://github.com/kazuma11121125/AuCamPRO)** | USB マイクの高音質録音に対応した Android カメラ。コードはすべて AI エージェント製<br><sub>Kotlin</sub> |
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-contact-dark.svg"><img src="assets/section-contact-light.svg" width="100%" alt="05 — Contact"></picture></h3>
 
-[X](https://twitter.com/kazuma11121125) ／ [Instagram](https://www.instagram.com/kazuma11121125) ／ [DPI-BOT を招待](https://discord.com/api/oauth2/authorize?client_id=943752169029505114&permissions=2684480528&scope=applications.commands%20bot)
+[X](https://twitter.com/kazuma11121125) ／ [Instagram](https://www.instagram.com/kazuma11121125)
