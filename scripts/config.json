@@ -24,6 +24,6 @@
     "akikaki-bot/school-scheduler-frontend",
     "akikaki-bot/hssapi-docs"
   ],
-  "tools": ["C++", "C", "Python", "ESP32", "LoRa", "OpenCV", "Dobot", "CMake", "Ubuntu", "Discord Bot"],
+  "tools": ["C++", "C", "Python", "STM32", "ESP32", "LoRa", "OpenCV", "Dobot", "CMake", "Ubuntu", "VSCode", "Discord Bot"],
   "sections": ["ABOUT", "TOOLS", "LOG", "WORKS", "CONTACT"]
 }
