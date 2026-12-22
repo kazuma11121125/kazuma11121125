@@ -63,4 +63,5 @@ def draw(start,end,commits,values,langs):
     return '\n'.join(svg+['</svg>'])
 
 if __name__=='__main__':
+    Path('assets').mkdir(exist_ok=True)
     Path('assets/activity.svg').write_text(draw(*collect()))
