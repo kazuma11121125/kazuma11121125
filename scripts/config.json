@@ -1,0 +1,29 @@
+{
+  "user": "kazuma11121125",
+  "name": "KAZUMA1112",
+  "tagline": "高専生。ロボコニスト。制御班。",
+  "corner": ["CONTROL ENGINEERING", "OITA, JAPAN"],
+  "author_match": "kazuma1112",
+  "repos": [
+    "kazuma11121125/kazuma11121125",
+    "kazuma11121125/FH6-TuneAnalyzer",
+    "kazuma11121125/AuCamPRO",
+    "kazuma11121125/BadApple",
+    "kazuma11121125/LOLA",
+    "kazuma11121125/dobot-Tic-Tac-Toe",
+    "kazuma11121125/photo_face",
+    "kazuma11121125/tab-rotator",
+    "kazuma11121125/kazuma1112-homepage",
+    "kazuma11121125/Photo-publishing-site",
+    "kazuma11121125/Puyoteto",
+    "kazuma11121125/M-kosen-festival",
+    "kazuma11121125/KOSEN-BOT-SYSTEM",
+    "kazuma11121125/Face-recognition-opencv",
+    "HSS-Project/HSS-bot",
+    "HSS-Project/HSS.py",
+    "akikaki-bot/school-scheduler-frontend",
+    "akikaki-bot/hssapi-docs"
+  ],
+  "tools": ["C++", "C", "Python", "ESP32", "LoRa", "OpenCV", "Dobot", "CMake", "Ubuntu", "Discord Bot"],
+  "sections": ["ABOUT", "TOOLS", "LOG", "WORKS", "CONTACT"]
+}
