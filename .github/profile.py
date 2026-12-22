@@ -22,21 +22,28 @@ def collect():
     return start,end,activity['totalCommitContributions'],activity['restrictedContributionsCount'],values
 
 def draw(start,end,commits,restricted,values):
-    svg = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 350" font-family="monospace" fill="#222422">',
-           '<rect width="1000" height="350" fill="#f5f5f1"/>']
-    def label(x,y,s,size=18,attrs=''):
+    weeks = [sum(values[i:i+7]) for i in range(0,364,7)]
+    peak = max(1,max(weeks))
+    svg = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 568" font-family="Helvetica Neue,Arial,sans-serif" fill="#191a1c">',
+           '<style>@media (prefers-color-scheme:dark){svg{fill:#f0f0ef}rect{fill:#101114}.bar{stroke:#f0f0ef}tspan,.muted{fill:#b5b5b7}.rule{stroke:#393a3d}}</style>',
+           f'<title>kazuma1112 · {start} – {end} · {sum(values)} contributions ({restricted} private) · {commits} public commits</title>',
+           '<rect width="1000" height="568" fill="#fafaf9"/>',
+           Path(__file__).with_name('wordmark.svg').read_text()]
+    def label(x,y,s,size,attrs=''):
         svg.append(f'<text x="{x}" y="{y}" font-size="{size}" {attrs}>{escape(str(s))}</text>')
-    label(36,43,'01 — ACTIVITY',21)
-    label(964,43,f'{start:%Y.%m.%d} — {end:%Y.%m.%d}',18,'text-anchor="end"')
-    for i,(n,title) in enumerate([(sum(values),'CONTRIBUTIONS'),(sum(v>0 for v in values),'ACTIVE DAYS'),(commits,'PUBLIC COMMITS')]):
-        x=36+320*i
-        label(x,113,f'{n:,}',54,'font-weight="bold"')
-        label(x,143,title)
-    for i,v in enumerate(values):
-        color=['#e2e3de','#e9c0aa','#ed986c','#ea6029','#a4310c'][sum(v>=t for t in (1,4,9,16))]
-        svg.append(f'<rect x="{36+i//7*17.9:.1f}" y="{170+i%7*15}" width="15" height="12" rx="2" fill="{color}"/>')
-    label(36,321,f'Includes {restricted:,} private contributions' if restricted else 'Public activity',18)
-    label(964,321,'52 WEEKS',18,'text-anchor="end"')
+    label(554,101,'1112',34,'letter-spacing="-2"')
+    label(948,192,'OITA, JP',18,'text-anchor="end" letter-spacing="3"')
+    label(52,278,'Contributions',22)
+    label(948,278,'52 weeks',21,'text-anchor="end" class="muted" fill="#626369"')
+    for i,v in enumerate(weeks):
+        x = 56+i*888/51
+        h = max(2,95*v/peak)
+        svg.append(f'<path d="M{x:.2f} 391v-{h:.2f}" class="bar" stroke="#191a1c" stroke-width="8"><title>{v} contributions</title></path>')
+    for x,n,title in [(52,sum(values),'total'),(338,restricted,'private'),(626,commits,'public commits')]:
+        svg.append(f'<text x="{x}" y="457" font-size="43" letter-spacing="-1.8">{n:,}<tspan dx="12" font-size="22" letter-spacing="0" fill="#57595c">{title}</tspan></text>')
+    svg.append('<path d="M52 490H948" class="rule" stroke="#cacbcc"/>')
+    for i,name in enumerate(['C++','C','Python','Kotlin','TypeScript']):
+        label([52,264,465,680,948][i],539,name,26,'text-anchor="'+['start','middle','middle','middle','end'][i]+'"')
     return '\n'.join(svg+['</svg>'])
 
 if __name__=='__main__':

@@ -2,7 +2,7 @@ name: Refresh public profile
 on:
   push:
     branches: [main, design/profile-oita]
-    paths: ['.github/workflows/profile.yml', '.github/profile.py']
+    paths: ['.github/workflows/profile.yml', '.github/profile.py', '.github/wordmark.svg']
   schedule:
     - cron: '21 15 * * *'
   workflow_dispatch:
