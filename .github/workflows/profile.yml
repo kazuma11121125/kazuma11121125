@@ -1,0 +1,25 @@
+name: Refresh public profile
+on:
+  push:
+    branches: [main, design/profile-oita]
+    paths: ['.github/workflows/profile.yml', '.github/profile.py']
+  schedule:
+    - cron: '21 15 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/profile.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/activity.svg
+          git diff --cached --quiet && exit 0
+          git commit -m 'Refresh public activity and language totals'
+          git push
