@@ -21,5 +21,5 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add assets/activity.svg
           git diff --cached --quiet && exit 0
-          git commit -m 'Refresh public activity and language totals'
+          git commit -m 'Refresh profile activity'
           git push

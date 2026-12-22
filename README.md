@@ -5,9 +5,19 @@ C++ と ROS 2 で、ロボットが走る経路を作り、狙った位置にぴ
 
 [ロボコンの開発記録 ↗](https://qiita.com/kazuma11121125/items/b414f2d02834a12bd18a)　 /　[Qiita ↗](https://qiita.com/kazuma11121125)　 /　[Repositories ↗](https://github.com/kazuma11121125?tab=repositories)
 
-<img width="100%" src="./assets/activity.svg" alt="直近52週間のコミット数、コントリビューション数、活動日数、日別の活動カレンダーと公開コードの言語別割合">
+<img width="100%" src="./assets/activity.svg" alt="直近52週間のコントリビューション数、活動日数、公開コミット数と日別の活動カレンダー">
 
-<sub>色が濃いほど、その日のコントリビューションが多くなります。言語の割合は個人の公開リポジトリに含まれるコード量で集計しています（フォークを除く）。</sub>
+<sub>左から、GitHub プロフィール上の活動総数、活動した日数、公開コミット数。カレンダーの色が濃いほど活動の多い日です。</sub>
+
+### 02　—　Languages
+
+| 言語 | 作っているもの |
+| :--- | :--- |
+| **C++** | ROS 2 での自己位置推定・経路追従、モーター制御 |
+| **C** | STM32 のファームウェア、CAN 通信 |
+| **Python** | 経路生成ツール、走行ログの解析、Discord Bot |
+| **Kotlin** | Android のロボット用コントローラー |
+| **TypeScript** | React での走行データの可視化 |
 
 ### 03　—　Selected works
 
