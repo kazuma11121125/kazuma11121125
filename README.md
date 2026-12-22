@@ -5,9 +5,7 @@
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-about-dark.svg"><img src="assets/section-about-light.svg" width="100%" alt="01 — About"></picture></h3>
 
 大分高専 ロボット研究部の制御班で、ロボットを動かすプログラムを書いています。
-ふだん使うのは Python と C / C++。Discord Bot もよく作ります。
-
-このアカウントは中学生のころから使っているので、昔のリポジトリほどコードが汚いです。
+Discord botも開発しています
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-tools-dark.svg"><img src="assets/section-tools-light.svg" width="100%" alt="02 — Tools"></picture></h3>
 
