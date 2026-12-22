@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 508" font-family="monospace" fill="#222422">
-<rect width="1000" height="508" fill="#f5f5f1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 350" font-family="monospace" fill="#222422">
+<rect width="1000" height="350" fill="#f5f5f1"/>
 <text x="36" y="43" font-size="21" >01 — ACTIVITY</text>
 <text x="964" y="43" font-size="18" text-anchor="end">2025.12.23 — 2026.12.21</text>
-<text x="36" y="113" font-size="54" font-weight="bold">122</text>
-<text x="36" y="143" font-size="18" >COMMITS</text>
-<text x="356" y="113" font-size="54" font-weight="bold">1,106</text>
-<text x="356" y="143" font-size="18" >CONTRIBUTIONS</text>
-<text x="676" y="113" font-size="54" font-weight="bold">148</text>
-<text x="676" y="143" font-size="18" >ACTIVE DAYS</text>
+<text x="36" y="113" font-size="54" font-weight="bold">1,106</text>
+<text x="36" y="143" font-size="18" >CONTRIBUTIONS</text>
+<text x="356" y="113" font-size="54" font-weight="bold">148</text>
+<text x="356" y="143" font-size="18" >ACTIVE DAYS</text>
+<text x="676" y="113" font-size="54" font-weight="bold">122</text>
+<text x="676" y="143" font-size="18" >PUBLIC COMMITS</text>
 <rect x="36.0" y="170" width="15" height="12" rx="2" fill="#e2e3de"/>
 <rect x="36.0" y="185" width="15" height="12" rx="2" fill="#e2e3de"/>
 <rect x="36.0" y="200" width="15" height="12" rx="2" fill="#e2e3de"/>
@@ -372,24 +372,6 @@
 <rect x="948.9" y="230" width="15" height="12" rx="2" fill="#e2e3de"/>
 <rect x="948.9" y="245" width="15" height="12" rx="2" fill="#e2e3de"/>
 <rect x="948.9" y="260" width="15" height="12" rx="2" fill="#e2e3de"/>
-<text x="36" y="324" font-size="21" >02 — LANGUAGES</text>
-<text x="964" y="324" font-size="18" text-anchor="end">PUBLIC REPOS / BYTES</text>
-<path fill="#eb5925" d="M36 350h424.81978828220565v22H36Z M36 405h15v15h-15Z"/>
-<text x="60" y="421" font-size="20" >Kotlin</text>
-<text x="313" y="421" font-size="20" text-anchor="end">45.8%</text>
-<path fill="#282b29" d="M460.81978828220565 350h239.8700000065519v22H460.81978828220565Z M356 405h15v15h-15Z"/>
-<text x="380" y="421" font-size="20" >C++</text>
-<text x="633" y="421" font-size="20" text-anchor="end">25.8%</text>
-<path fill="#78988d" d="M700.6897882887575 350h161.52477695726267v22H700.6897882887575Z M676 405h15v15h-15Z"/>
-<text x="700" y="421" font-size="20" >Python</text>
-<text x="953" y="421" font-size="20" text-anchor="end">17.4%</text>
-<path fill="#d5ab50" d="M862.2145652460202 350h50.69207227783686v22H862.2145652460202Z M36 451h15v15h-15Z"/>
-<text x="60" y="467" font-size="20" >TypeScript</text>
-<text x="313" y="467" font-size="20" text-anchor="end">5.5%</text>
-<path fill="#8288ab" d="M912.9066375238571 350h24.390539856133586v22H912.9066375238571Z M356 451h15v15h-15Z"/>
-<text x="380" y="467" font-size="20" >HTML</text>
-<text x="633" y="467" font-size="20" text-anchor="end">2.6%</text>
-<path fill="#bdbdb8" d="M937.2971773799907 350h26.702822620009343v22H937.2971773799907Z M676 451h15v15h-15Z"/>
-<text x="700" y="467" font-size="20" >Other</text>
-<text x="953" y="467" font-size="20" text-anchor="end">2.9%</text>
+<text x="36" y="321" font-size="18" >Includes 969 private contributions</text>
+<text x="964" y="321" font-size="18" text-anchor="end">52 WEEKS</text>
 </svg>
