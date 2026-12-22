@@ -223,15 +223,21 @@ def section(i, name):
     return draw
 
 
-def tools(t):
-    x, y = 0, 0
+def tools_layout():
+    x, y, out = 0, 0, []
     for s in CFG["tools"]:
         w = width(s, 17, sp=.5) + 36
-        if x + w > W:
+        if x + w > W - 1:
             x, y = 0, y + 52
+        out.append((x, y, w, s))
+        x += w + 11
+    return out, y + 41
+
+
+def tools(t):
+    for x, y, w, s in tools_layout()[0]:
         yield f'<rect x="{x + .5:.1f}" y="{y + .5}" width="{w:.1f}" height="39" fill="none" stroke="{t["line"]}"/>'
         yield text(x + 18, y + 26, s, 17, t["ink"], sp=.5)
-        x += w + 11
 
 
 def terrain(total, days):
@@ -337,7 +343,7 @@ def main():
     save("header", 440, "KAZUMA1112", header)
     for i, s in enumerate(CFG["sections"], 1):
         save(f"section-{s.lower()}", 62, s, section(i, s))
-    save("tools", 93, ", ".join(CFG["tools"]), tools)
+    save("tools", tools_layout()[1], ", ".join(CFG["tools"]), tools)
     save("terrain", 470, f"{total:,} contributions in the last 12 months", terrain(total, days))
     save("tiles", 140, "Commit stats", tiles(n, days))
     save("detail", 244, "Languages and commit hours", detail(langs, hours))
