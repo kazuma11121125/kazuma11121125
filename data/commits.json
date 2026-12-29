@@ -1,13 +1,14 @@
 {
-"commits": 619,
+"commits": 621,
 "langs": {
-"Python": 255,
-"C++": 91,
+"Python": 256,
+"C++": 92,
 "Kotlin": 82,
 "HTML / CSS": 23,
 "TypeScript": 20,
 "JavaScript": 15,
-"Shell": 14
+"Shell": 14,
+"C": 1
 },
 "hours": [
 52,
@@ -22,8 +23,8 @@
 15,
 22,
 65,
-39,
-33,
+40,
+34,
 29,
 30,
 25,
